@@ -1,0 +1,6 @@
+.vercel/
+.deployment-tools/
+dist/
+node_modules/
+.env
+.env.*
